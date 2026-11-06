@@ -1,7 +1,7 @@
 # Alex Marin
 
 ### About Me
-I am a 3rd-year student pursuing a degree in Systems Engineering at the Faculty of Automatic Control and Computers (ACS), National University of Science and Technology Politehnica Bucharest (UPB). I have a strong interest in building scalable software and am consistently working to improve my development skills.
+I am a 4th-year student pursuing a degree in Systems Engineering at the Faculty of Automatic Control and Computers (ACS), National University of Science and Technology Politehnica Bucharest (UPB). I have a strong interest in building scalable software and am consistently working to improve my development skills.
 
 * Currently studying core engineering concepts and applying them to software projects.
 * Focusing on improving my knowledge of backend architecture and interactive web applications.
