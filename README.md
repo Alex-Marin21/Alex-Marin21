@@ -1,6 +1,6 @@
-<img src="assets/header.jpg" width="100%" alt="Alex Marin. Full-stack apps in Java, TypeScript and Python. Systems engineering student in Bucharest, open to internships.">
+<a href="https://alex-marin21.github.io"><img src="assets/header.jpg" width="100%" alt="Alex Marin. Full-stack apps in Java, TypeScript and Python. Systems engineering student in Bucharest, open to internships."></a>
 
-I'm in my 4th year at the Faculty of Automatic Control and Computers, Politehnica Bucharest. [Message me on LinkedIn](https://www.linkedin.com/in/alex-marin-587299300) if you have an internship or a project in mind.
+I'm in my 4th year at the Faculty of Automatic Control and Computers, Politehnica Bucharest. [See my portfolio](https://alex-marin21.github.io), or [message me on LinkedIn](https://www.linkedin.com/in/alex-marin-587299300) if you have an internship or a project in mind.
 
 ## CrowdWise
 
