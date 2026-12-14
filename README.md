@@ -4,7 +4,7 @@ I'm in my 4th year at the Faculty of Automatic Control and Computers, Politehnic
 
 ## CrowdWise
 
-Predicts how full each zone of a festival will be in the next hour. Five of us built it in 24 hours at [hackstage.ai](https://hackstage.ai). I led the team and worked on the backend, the integration and the Command Center.
+Predicts how full each zone of a festival will be in the next hour. Five of us built it in 24 hours at [hackstage.ai](https://hackstage.ai). I came up with the idea and helped the whole team, including on the backend and the integration.
 
 <a href="https://crowdwise-nibiru.vercel.app/organizator"><img src="assets/crowdwise.jpg" width="100%" alt="CrowdWise Command Center: a 3D park map with how full each zone is, and advice on what to prepare next"></a>
 
